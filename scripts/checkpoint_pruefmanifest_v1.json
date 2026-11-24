@@ -1,0 +1,3858 @@
+{
+  "model_source_sha256": "628fe9d3fa54d1729bca2c44008d277fc8169e6a07054241e3858ecd8ab1a77d",
+  "models": [
+    {
+      "run": "paired_gravel_v2_1147219_0",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "9042132fce52237d2d4bf568470ece153f9f67acb703792f7bf299f0566139b6",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_gravel_v2_1147866/metadata.json",
+          "epoch": 29,
+          "sha256": "d6f8a3a50190d603a3f9454312fe05795afd15b413c0f1492624a2b04192ad45",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_gravel_v2_1147219_0/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_gravel_v2_1147219_1",
+      "selected_epoch": 36,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "1547549e9747007de2f095040828cf084cbce20268683c80002206722c1394b2",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_gravel_v2_1147866/metadata.json",
+          "epoch": 36,
+          "sha256": "6b038bf311dc4145ef09a2b2b2e75ab81bf1d9b716c2e3e337d53621e4aaf4bf",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_gravel_v2_1147219_1/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_0",
+      "selected_epoch": 36,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 0,
+        "search_variant_id": 0,
+        "search_variant": {
+          "impervious_weight": 0.4,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "379cbdcf2c857152b77110dd87fc2fbe0a2e50d531822a874c9c7722d12eef74",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_0/metadata.json",
+          "epoch": 36,
+          "sha256": "c3fe5dc31ffaa34993c72f874462718cab6fa99b8cff7162449597f77be481c8",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_0/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_1",
+      "selected_epoch": 29,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 1,
+        "search_variant_id": 0,
+        "search_variant": {
+          "impervious_weight": 0.4,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "8befc28fa4ee0f06bce67ef2b2b2db6d45d7d58c2b4156f04526c4a10ba214b1",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_1/metadata.json",
+          "epoch": 29,
+          "sha256": "9004996759e89e6b33e5b91d7017ec6be78b15f90ef01b29ecf0bbafe71fbe26",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_1/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_10",
+      "selected_epoch": 21,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 10,
+        "search_variant_id": 5,
+        "search_variant": {
+          "impervious_weight": 0.6,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "5fb11f97f1082666684a4206b8fda8b28fe0303dc680cb675933d7612d2e4722",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_10/metadata.json",
+          "epoch": 21,
+          "sha256": "1bd00094bd9f39e399008c0df5fe9ab7d0813eeecc3a198de63c4fcee62763ea",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_10/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_11",
+      "selected_epoch": 29,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 11,
+        "search_variant_id": 5,
+        "search_variant": {
+          "impervious_weight": 0.6,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "b2204867812f339b9a644fc0a233956c88c2d2b82e0c153335ed3ead1333fb0d",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_11/metadata.json",
+          "epoch": 29,
+          "sha256": "be1a929d0d552bcc712068b6835ad0bbdb3983c9883a6db47998170e149abd16",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_11/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_12",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 12,
+        "search_variant_id": 6,
+        "search_variant": {
+          "impervious_weight": 0.6,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "6c98778b0f35968a386d918871af4d1985c84599d8fc8d41a43dcce38a774146",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_12/metadata.json",
+          "epoch": 29,
+          "sha256": "8ac917728d685007ebde22251c96889b6605c88e4d642c3c3dc15efac866287e",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_12/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_13",
+      "selected_epoch": 38,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 13,
+        "search_variant_id": 6,
+        "search_variant": {
+          "impervious_weight": 0.6,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "fdf6bdb4fc90634333966ba1cc03527aed60feef6eb41537984d5e2ff2e39655",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_13/metadata.json",
+          "epoch": 38,
+          "sha256": "ac4c6f6269c4bdd7798a315f651e039ea529368cc884b89176e1c31dc6729e1b",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_13/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_14",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 14,
+        "search_variant_id": 7,
+        "search_variant": {
+          "impervious_weight": 0.6,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "dfd668891d7f2f38c9fd436f38f6170f98e76a550c429aff54ed15804be2527c",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_14/metadata.json",
+          "epoch": 29,
+          "sha256": "26f854517947fc0dcaa98532925c7a1f5c47e49e56aacc36fb3913747174de52",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_14/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_15",
+      "selected_epoch": 36,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 15,
+        "search_variant_id": 7,
+        "search_variant": {
+          "impervious_weight": 0.6,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "0d6da70a1d804693da2b5a7df80aeadceab216381217facf0244ea782d3b0ee5",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_15/metadata.json",
+          "epoch": 36,
+          "sha256": "34b067df49338f7ccca982be06c1b89d3f9ab3c960235675bc99085594359f9e",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_15/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_16",
+      "selected_epoch": 40,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 16,
+        "search_variant_id": 8,
+        "search_variant": {
+          "impervious_weight": 0.8,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "348eeacd4808167f221d562acb6e48dff25c32687f0cd8e084d4f55dc3f48d4a",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_16/metadata.json",
+          "epoch": 40,
+          "sha256": "cdef8ed28eb0e30caf7a34405413688ef23dfb40e02d94dc23533d61c0edb723",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_16/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_17",
+      "selected_epoch": 29,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 17,
+        "search_variant_id": 8,
+        "search_variant": {
+          "impervious_weight": 0.8,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "08dd3e32d66d476781024f0d593785b2486698f94f12e8578ede538f11bcc65d",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_17/metadata.json",
+          "epoch": 29,
+          "sha256": "1c1bf34e01c4d7ef1fc8b54f691463cc6fd499fceadac327fc2bfb85ef7125bb",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_17/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_18",
+      "selected_epoch": 30,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 18,
+        "search_variant_id": 9,
+        "search_variant": {
+          "impervious_weight": 0.8,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "c3026a8de3d1464feaa33d593831172e7cb17658638b0937d93c09f6a7b57505",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_18/metadata.json",
+          "epoch": 30,
+          "sha256": "05eeafe31c64d55f6cb5a77e8d427f7164bead9681390f89d5f605d833bcede1",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_18/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_19",
+      "selected_epoch": 32,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 19,
+        "search_variant_id": 9,
+        "search_variant": {
+          "impervious_weight": 0.8,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "aa9029dee922acf51bea7723dda1292661c79dbc0005d3ed0405172b588ee55c",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_19/metadata.json",
+          "epoch": 32,
+          "sha256": "6fafdf36af237eb44f68b14021f514a6b4add2b1b60943c6e92344175dc43a22",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_19/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_2",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 2,
+        "search_variant_id": 1,
+        "search_variant": {
+          "impervious_weight": 0.4,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "db39597e1a3cdabf1a67c65b82aae3c0321c3227e11749f1b44060e1f80f410b",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_2/metadata.json",
+          "epoch": 29,
+          "sha256": "e6a5a42abb570d2ba92efcc27391b5aae4eafe60c0897c90407b3c61132b8526",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_2/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_20",
+      "selected_epoch": 26,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 20,
+        "search_variant_id": 10,
+        "search_variant": {
+          "impervious_weight": 0.8,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "84244fa6b32e410d171b95e4d73832276cd1bab2944298e4f45406aa4e428d6d",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_20/metadata.json",
+          "epoch": 26,
+          "sha256": "a7265883456439f2f686b22958127e96a4d17db10f38da7c641dae902fd70087",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_20/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_21",
+      "selected_epoch": 35,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 21,
+        "search_variant_id": 10,
+        "search_variant": {
+          "impervious_weight": 0.8,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "44529e8d3ac376a5c00ed81dd30aeadcfc752b95d3dde8cb42b6dd4ff5d02309",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_21/metadata.json",
+          "epoch": 35,
+          "sha256": "c873d4f59ab246a1accdf3397e63b71a5fe187596dabff09c7f007381c9dbcbe",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_21/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_22",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 22,
+        "search_variant_id": 11,
+        "search_variant": {
+          "impervious_weight": 0.8,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "7517d5ed6f1e31226a953560d74e3806981c3c58039a96f3d6d26aa8d9ae5bf0",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_22/metadata.json",
+          "epoch": 29,
+          "sha256": "240eace095d7464bbb6dd9bf814843e761a850bf182a52df27ff52aea51f8dbb",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_22/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_23",
+      "selected_epoch": 32,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 23,
+        "search_variant_id": 11,
+        "search_variant": {
+          "impervious_weight": 0.8,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "40d327d45553ec594a08a8320321531d56b34fae766f4665c81f0a4b941c12fb",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_23/metadata.json",
+          "epoch": 32,
+          "sha256": "5e0b4b1b624686ec7f585fda16071f5e51be79726d663afab1bf9791a1463f58",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_23/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_3",
+      "selected_epoch": 26,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 3,
+        "search_variant_id": 1,
+        "search_variant": {
+          "impervious_weight": 0.4,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "de5795af9dda7f7b65df741e6f62f18f2283aa9e06d8710fb418bfad91ccfb96",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_3/metadata.json",
+          "epoch": 26,
+          "sha256": "5993cdfe9c6060d721212708483e85a974acf438da10023b9be06a26adf4373a",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_3/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_4",
+      "selected_epoch": 31,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 4,
+        "search_variant_id": 2,
+        "search_variant": {
+          "impervious_weight": 0.4,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "d0d83e95112bc815037ba0825342fd5be534c2c951d10eb27c7c8886bdb31feb",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_4/metadata.json",
+          "epoch": 31,
+          "sha256": "f9f2cc9c2dfaefb0018f63fb7998f627161d45181888b39c2db987ef3a42894d",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_4/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_5",
+      "selected_epoch": 28,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 5,
+        "search_variant_id": 2,
+        "search_variant": {
+          "impervious_weight": 0.4,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "2c849514fdd4a7a85a537e42490583cbb79d512468a378537e31ad9bcb07dc1a",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_5/metadata.json",
+          "epoch": 28,
+          "sha256": "4151ed046258440b170f69efb5b717beca64682ac8a6171869c23ca70acc64b3",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_5/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_6",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 6,
+        "search_variant_id": 3,
+        "search_variant": {
+          "impervious_weight": 0.4,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "58e740809f8157c3d7c0f42599f6bf979aa1ce94c7d952c7f09748223da0bb44",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_6/metadata.json",
+          "epoch": 29,
+          "sha256": "b68c102c59da88fe662c25f92f0b657526746c66b6348b7edfac81c4252678ca",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_6/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_7",
+      "selected_epoch": 32,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.8
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 7,
+        "search_variant_id": 3,
+        "search_variant": {
+          "impervious_weight": 0.4,
+          "max_lr": 0.0005,
+          "unsealed_weight": 0.8
+        }
+      },
+      "config_sha256": "c61d55cca35817c4e960a46311090b3dce9274d8f310e818c8e6b122e0385225",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_7/metadata.json",
+          "epoch": 32,
+          "sha256": "e71b5027ed38ef3f19f31d9bae3277985d09cc18a8e6a78a2c4caa11319cd796",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_7/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_8",
+      "selected_epoch": 38,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "nir_dir": null,
+        "nir_divisor": null,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 8,
+        "search_variant_id": 4,
+        "search_variant": {
+          "impervious_weight": 0.6,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "fae1fdd57b799d6b9a979de71cca7b2f62b9013503366ecbbd0fab4abda15ee8",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_8/metadata.json",
+          "epoch": 38,
+          "sha256": "2fe6a0bdb863a184e531b183e0a6e26c5393ba5ae238d7483df0282f1c6556ec",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_8/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "paired_search_gravel_v2_1147980_9",
+      "selected_epoch": 29,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "paired_search_gravel_v2",
+        "modality": "rgb_nir",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/gravel_labels_v2_1147154",
+        "overlay_metadata_sha256": "730c0a7f8e068a76e1bb33ad0a8145793f555e975882196eee1fb08983da6b9f",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "search_task": 9,
+        "search_variant_id": 4,
+        "search_variant": {
+          "impervious_weight": 0.6,
+          "max_lr": 0.001,
+          "unsealed_weight": 0.4
+        }
+      },
+      "config_sha256": "4b8ff5c1d92747ee41de8c6497b93dedabc0a3591ee1faaf67456b9ec793fb05",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_search_v2_1147980_9/metadata.json",
+          "epoch": 29,
+          "sha256": "bb6cad14e2d4ab1f4ad1db301f073a1b0db11c3c671731d9de30404e48a5d963",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/paired_search_gravel_v2_1147980_9/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "gravel_v2"
+    },
+    {
+      "run": "rgb_manual_ft_v1_1075032",
+      "selected_epoch": 1,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "experiment": "rgb_manual_finetune_v1",
+        "epochs": 10,
+        "lr": 1e-05,
+        "seed": 42,
+        "batch_size": 2,
+        "dropout": 0.6,
+        "weight_decay": 5e-05,
+        "augmentation": false,
+        "bn_statistics_and_affine_frozen": true,
+        "loss": "masked focal gamma2 + 0.2 dice on corrected entries",
+        "selection": "highest manual-val accuracy; tie lower full-val loss; epoch0 eligible",
+        "parent_checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_v1_1073682/best_checkpoint.pth",
+        "parent_sha256": "2844e1bbd746703a8a33aab6e099960468573ef75e69d982adb0f30595da10c4",
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v2_labels_v1",
+        "classes": [
+          "water",
+          "tree_canopy",
+          "low_vegetation",
+          "impervious",
+          "buildings"
+        ],
+        "manual_val_entries": 41652,
+        "corrected_train_entries": 9617,
+        "limitations": [
+          "Eight targeted training tiles; small pilot; repeated entries included.",
+          "Validation for selection is not independent test evidence.",
+          "Manual polygons 2025 versus LiDAR 2024; no visibility filter.",
+          "Only corrected entries directly supervised; other predictions may change.",
+          "No test data loaded. No oversampling or replay."
+        ]
+      },
+      "config_sha256": "8c3b0725b66290f1dca15303f2e26dd98bc6f3bc3c908d4d8c834fc50230a7c0",
+      "checkpoint_evidence": [],
+      "training_labels": "manual_train_v1"
+    },
+    {
+      "run": "rgb_manual_ft_v2_1077663",
+      "selected_epoch": 3,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "experiment": "rgb_manual_finetune_v2",
+        "epochs": 10,
+        "lr": 0.0001,
+        "seed": 42,
+        "batch_size": 2,
+        "dropout": 0.6,
+        "weight_decay": 5e-05,
+        "augmentation": false,
+        "bn_statistics_and_affine_frozen": true,
+        "loss": "train: 0.5 class-balanced corrected CE + 0.5 unchanged-point CE; validation: original focal+dice",
+        "trainable": "fc_layer convolution weights only; all BatchNorm frozen",
+        "replay": "unchanged points within the same eight corrected training tiles",
+        "selection": "highest manual-val accuracy; tie lower full-val loss; epoch0 eligible",
+        "parent_checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_v1_1073682/best_checkpoint.pth",
+        "parent_sha256": "2844e1bbd746703a8a33aab6e099960468573ef75e69d982adb0f30595da10c4",
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v2_labels_v1",
+        "classes": [
+          "water",
+          "tree_canopy",
+          "low_vegetation",
+          "impervious",
+          "buildings"
+        ],
+        "manual_val_entries": 41652,
+        "corrected_train_entries": 9617,
+        "limitations": [
+          "Eight targeted training tiles; small pilot; repeated entries included.",
+          "Validation for selection is not independent test evidence.",
+          "Manual polygons 2025 versus LiDAR 2024; no visibility filter.",
+          "Unchanged replay labels are automatic and may contain errors.",
+          "No test data loaded. Replay limited to eight training tiles; no new manual annotation."
+        ]
+      },
+      "config_sha256": "6c1690ce7a5f2594b503f2badf42e85a5a3287477627f65e31f583aa7439b8df",
+      "checkpoint_evidence": [],
+      "training_labels": "manual_train_v1"
+    },
+    {
+      "run": "rgb_search_v1_1077691_0",
+      "selected_epoch": 32,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "off",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "9b3448110a2fcec80d73aa2574e46534190997d2fabcabf86570984026fed7a7",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_rgb_search_v1_1079407_task0/metadata.json",
+          "epoch": null,
+          "sha256": null,
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/rgb_search_v1_1077691_0/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_1",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "mild",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "0511d926ee59589e5ecd981eb08ed4681e4bddbcd1482951477a1e0742e90f97",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_10",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "off",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "151f9da9a235580600df1ba347ccaec6ced085c481b6d69feb56f6e5424feb84",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_11",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "mild",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "4f211e789bbedfcd52625ca1545d50a1a3f4b2941129a0741237c10fa15ace09",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_2",
+      "selected_epoch": 26,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "off",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "bc8d97e5366d69729a164cbc6e4cf89a72710c0d70100fe6f435af77a99683eb",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_3",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "mild",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "58cd31c0eb57d54829aa586d85d7933a4bdbd22a58bc5cbb6c9ca1c6b3934dde",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_4",
+      "selected_epoch": 31,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "off",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "148cf1660b7f3359660df125ef2f5d031d77282ec26c0accb559fef8936a7b8d",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_5",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "mild",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "95d1034f09c686fa42cc70b973721beab38407590648782ceed24341d84ead19",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_rgb_search_v1_1079407_task5/metadata.json",
+          "epoch": null,
+          "sha256": null,
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/rgb_search_v1_1077691_5/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_6",
+      "selected_epoch": 26,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "off",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "eb46ddd595b9812a87f4438a6b1c4731aeb5199dadea6e0e2837a5d2ddff0823",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_7",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.0005,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "mild",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "a62fc680e4b85022f3a19dd3bbc08568bd6a5ca5e831a5e193997f5de47f5326",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_8",
+      "selected_epoch": 29,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "off",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "b6bb24511e04aa64724fdcd7d7fe6c650ab3b340b35e4738f44d131188c18386",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_rgb_search_v1_1079407_task8/metadata.json",
+          "epoch": null,
+          "sha256": null,
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/rgb_search_v1_1077691_8/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "rgb_search_v1_1077691_9",
+      "selected_epoch": 30,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.8,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_search_v1",
+        "rgb_augmentation": "mild",
+        "rgb_augmentation_parameters": {
+          "brightness": [
+            0.9,
+            1.1
+          ],
+          "contrast": [
+            0.9,
+            1.1
+          ],
+          "channel_gain": [
+            0.97,
+            1.03
+          ],
+          "probability": 0.5
+        },
+        "checkpoint_selection": "lowest validation loss; ranking selected checkpoints by impervious IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "8284e24d994fdeb624b04173990dbb5212348036ec0daeaff2e92180b9a0cc51",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "train_split_B_1065044",
+      "selected_epoch": 38,
+      "features": 7,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_v1",
+        "epochs": 50,
+        "batch_size": 8,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        }
+      },
+      "config_sha256": "8c03273236e05f01c53704de3aed5957d4be53ada652bf0587e920f293bafa69",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/pointnet_qgis_1065048/export_metadata.json",
+          "epoch": 38,
+          "sha256": null,
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_1065044/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "train_split_B_b24_1065610",
+      "selected_epoch": 43,
+      "features": 7,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        }
+      },
+      "config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+      "checkpoint_evidence": [
+        {
+          "file": "runs/test_split_B_1065611/test_results.json",
+          "epoch": 43,
+          "sha256": "831579b950798ddb726f81eec63ec9f1e134cda3dca52b6efdb0157435c0ff8f",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "train_split_B_b48_1065047",
+      "selected_epoch": 49,
+      "features": 7,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_v1",
+        "epochs": 50,
+        "batch_size": 48,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        }
+      },
+      "config_sha256": "93d5b9c4344ef6a1b19245f376511faa4b1d2daf470cdf9d51f37d776e88748b",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "train_split_B_lidar_normalized_v1_1077684",
+      "selected_epoch": 22,
+      "features": 7,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "lidar_normalized_v1",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "not present",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 7,
+        "model_input_channels": 4,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "not applicable; RGB absent",
+        "fresh_initialization": true
+      },
+      "config_sha256": "27ea536ec710cc4e78fd2154c039964e088d0bd1387fe6b4450f215e21b609d3",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_lidar_normalized_v1_1077688/metadata.json",
+          "epoch": null,
+          "sha256": null,
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_lidar_normalized_v1_1077684/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "train_split_B_rgb_nir_unsealed6_v1_1145908",
+      "selected_epoch": 43,
+      "features": 11,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_nir_unsealed6_v1",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/unsealed_labels_v1_1105712",
+        "overlay_metadata_sha256": "020839df45ac64093139ba8b8998b2ce36324011691d31a3750031dd43c2db88",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 11,
+        "model_input_channels": 8,
+        "nir_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/nir_v1_1145813",
+        "nir_divisor": 5913.0,
+        "nir_clipping": false,
+        "nir_metadata_sha256": "4d0f0b15397543892f9d11228699d16722cbf59218bb155db72762e760a9a8e4",
+        "comparison_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715",
+        "comparison_config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "b8aafafd018ef029ba90381ff48567dae5e508c75d862adc1dc1187259204519",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_gravel_v2_1147866/metadata.json",
+          "epoch": 43,
+          "sha256": "1f2380344971a36004d6452a52bade89bd6bb5f30b1261f1c4370c39e48e42a8",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_nir_unsealed6_v1_1145908/best_checkpoint.pth"
+        },
+        {
+          "file": "data/qa/manual_rgb_nir6_v1_1146607/metadata.json",
+          "epoch": 43,
+          "sha256": "1f2380344971a36004d6452a52bade89bd6bb5f30b1261f1c4370c39e48e42a8",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_nir_unsealed6_v1_1145908/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "unsealed_v1"
+    },
+    {
+      "run": "train_split_B_rgb_normalized_ce_v1_1077686",
+      "selected_epoch": 32,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": null,
+        "loss": "unweighted_cross_entropy",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_ce_v1",
+        "checkpoint_selection": "highest automatic validation mean IoU; strict improvement",
+        "early_stopping_metric": "automatic validation mean IoU",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "da36da288383bdfe176d15f3d9366e3f3a3d81dc44aecd36da37847021590b18",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_rgb_normalized_ce_v1_1077689/metadata.json",
+          "epoch": null,
+          "sha256": null,
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_normalized_ce_v1_1077686/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "train_split_B_rgb_normalized_impw_v1_1077690",
+      "selected_epoch": 32,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.6,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_impw_v1",
+        "experiment_change": "impervious focal alpha 0.4 to 0.6; other settings unchanged",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "5f233c756e3d6cd143bfbc942f1a5614c65c372e3ed898fc401648d84919a8f5",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "train_split_B_rgb_normalized_v1_1077667",
+      "selected_epoch": 32,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_v1",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "2f551e7368ef68cf2cc02316affa4fe13106d75b5f1eeed5c2b4e502baa71991",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_rgb_normalized_v1_1077677/metadata.json",
+          "epoch": null,
+          "sha256": null,
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_normalized_v1_1077667/best_checkpoint.pth"
+        },
+        {
+          "file": "data/qa/rgb_usage_normalized_v1_1077685/config.json",
+          "epoch": null,
+          "sha256": null,
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_normalized_v1_1077667/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "train_split_B_rgb_normalized_v1_1077668",
+      "selected_epoch": 32,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_v1",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "2f551e7368ef68cf2cc02316affa4fe13106d75b5f1eeed5c2b4e502baa71991",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "train_split_B_rgb_normalized_v1_1077669",
+      "selected_epoch": 26,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_normalized_v1",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "2f551e7368ef68cf2cc02316affa4fe13106d75b5f1eeed5c2b4e502baa71991",
+      "checkpoint_evidence": [],
+      "training_labels": "original_5"
+    },
+    {
+      "run": "train_split_B_rgb_unsealed6_os5_v1_1105719",
+      "selected_epoch": 30,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_unsealed6_os5_v1",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/unsealed_labels_v1_1105712",
+        "overlay_metadata_sha256": "020839df45ac64093139ba8b8998b2ce36324011691d31a3750031dd43c2db88",
+        "num_classes": 6,
+        "sampling": "weighted replacement: tiles containing class 5 weight 5, others 1; N draws per epoch",
+        "positive_tile_weight": 5.0,
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true,
+        "sampling_details": {
+          "positive_tiles": 180,
+          "total_tiles": 4302,
+          "expected_positive_draw_fraction": 0.17921146953405018,
+          "draws_per_epoch": 4302,
+          "replacement": true
+        }
+      },
+      "config_sha256": "5463771e03faadec32e7fd96bcce20161fd90547b626db2dc410a07aaa6e195f",
+      "checkpoint_evidence": [],
+      "training_labels": "unsealed_v1"
+    },
+    {
+      "run": "train_split_B_rgb_unsealed6_v1_1105715",
+      "selected_epoch": 38,
+      "features": 10,
+      "num_classes": 6,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45,
+          0.4
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_unsealed6_v1",
+        "overlay_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/unsealed_labels_v1_1105712",
+        "overlay_metadata_sha256": "020839df45ac64093139ba8b8998b2ce36324011691d31a3750031dd43c2db88",
+        "num_classes": 6,
+        "sampling": "uniform tiles; no oversampling",
+        "checkpoint_selection": "lowest validation loss",
+        "attribute_scaling": {
+          "version": "las_format6_fixed_scaling_v1",
+          "intensity_divisor": 65535.0,
+          "return_num_divisor": 15.0,
+          "num_returns_divisor": 15.0,
+          "scan_angle_divisor": 30000.0,
+          "xyz": "unchanged metres",
+          "rgb": "unchanged; already divided by 255",
+          "clipping": false,
+          "zero_returns": "preserved; no imputation"
+        },
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "4d5774c3a9059a50177df4d683f5ad7ec10b6d116fa3a89ba573b62e13d40918",
+      "checkpoint_evidence": [
+        {
+          "file": "data/qa/manual_paired_gravel_v2_1147866/metadata.json",
+          "epoch": 38,
+          "sha256": "56e7ccb11a2ff868d47470c4c17d5da0910373b1e95402e43a43e6a926e98a34",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715/best_checkpoint.pth"
+        },
+        {
+          "file": "data/qa/manual_rgb_nir6_v1_1146607/metadata.json",
+          "epoch": 38,
+          "sha256": "56e7ccb11a2ff868d47470c4c17d5da0910373b1e95402e43a43e6a926e98a34",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715/best_checkpoint.pth"
+        },
+        {
+          "file": "data/qa/unsealed6_v1_1105717/metadata.json",
+          "epoch": null,
+          "sha256": null,
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_unsealed6_v1_1105715/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "unsealed_v1"
+    },
+    {
+      "run": "train_split_B_rgb_v1_1073682",
+      "selected_epoch": 48,
+      "features": 10,
+      "num_classes": 5,
+      "config": {
+        "data_dir": "/cfs/earth/scratch/troxlflo/BA/data/processed/waedenswil_pointnet_split_B_rgb_v1",
+        "epochs": 50,
+        "batch_size": 24,
+        "num_workers": 2,
+        "patience": 10,
+        "seed": 42,
+        "lr": 0.001,
+        "weight_decay": 5e-05,
+        "dropout": 0.6,
+        "class_weights": [
+          2.0,
+          0.6,
+          0.2,
+          0.4,
+          0.45
+        ],
+        "loss": "focal(gamma=2) + 0.2 * dice",
+        "augmentation": {
+          "rotation": 180,
+          "jitter_sigma": 0.02,
+          "jitter_clip": 0.05,
+          "scale": [
+            0.8,
+            1.2
+          ]
+        },
+        "experiment": "rgb_v1",
+        "num_features": 10,
+        "model_input_channels": 7,
+        "baseline_run_dir": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_b24_1065610",
+        "baseline_config_sha256": "2815e8b49a0a71ef6cfe2da6089f82e0a156a76b6ad75063e5a63b81588eb371",
+        "rgb_normalization": "already divided by 255 in exported data",
+        "fresh_initialization": true
+      },
+      "config_sha256": "493dbe3070316238944c090bfd13154db1a7c7b8ad6a3b258870f166bce3456b",
+      "checkpoint_evidence": [
+        {
+          "file": "runs/test_split_B_rgb_v1_1073698/test_results.json",
+          "epoch": 48,
+          "sha256": "2844e1bbd746703a8a33aab6e099960468573ef75e69d982adb0f30595da10c4",
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_v1_1073682/best_checkpoint.pth"
+        },
+        {
+          "file": "data/qa/rgb_usage_v1_1077666/config.json",
+          "epoch": null,
+          "sha256": null,
+          "checkpoint": "/cfs/earth/scratch/troxlflo/BA/runs/train_split_B_rgb_v1_1073682/best_checkpoint.pth"
+        }
+      ],
+      "training_labels": "original_5"
+    }
+  ]
+}

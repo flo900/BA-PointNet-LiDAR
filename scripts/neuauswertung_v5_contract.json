@@ -1,0 +1,9 @@
+{
+  "reference_sha256": "a4c49af4a10367c834e3a46e8519cbc77c27e932c328421179bfd21f2599cba5",
+  "original_reference_sha256": "5f862c512da65c41078647f849b8e51413f3bc85fd3eef599465660a2636520f",
+  "previous_report_sha256": "aeeac227390d03bbbfc4956258130732c2626c654a163a575408f1a5b29193c7",
+  "expected_models": 53,
+  "features": 222,
+  "reference_version": "manual_test_v5",
+  "gebiet_note": "FIDs 592/593 have gebiet_id 14 but lie in frozen area 15; geometric membership used, no attribute edits."
+}

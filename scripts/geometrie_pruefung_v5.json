@@ -1,0 +1,24 @@
+{
+  "original_sha256": "5f862c512da65c41078647f849b8e51413f3bc85fd3eef599465660a2636520f",
+  "reviewed_sha256": "a4c49af4a10367c834e3a46e8519cbc77c27e932c328421179bfd21f2599cba5",
+  "features": 222,
+  "areas": 20,
+  "geometry_repairs": [
+    {
+      "fid": 587,
+      "old_area_m2": 5.1355903186587994,
+      "new_area_m2": 5.135791688070669,
+      "area_change_m2": 0.0002013694118696563,
+      "method": "GEOS MakeValid; attributes unchanged; polygon components retained"
+    },
+    {
+      "fid": 591,
+      "old_area_m2": 23.94799835656351,
+      "new_area_m2": 23.946500776888975,
+      "area_change_m2": -0.001497579674534677,
+      "method": "GEOS MakeValid; attributes unchanged; polygon components retained"
+    }
+  ],
+  "attributes_unchanged": true,
+  "source_unchanged": true
+}

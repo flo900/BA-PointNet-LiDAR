@@ -16,3 +16,13 @@ lightning_logs/
 /Organisation/
 /archive/
 
+
+# Lokal erzeugte Auswertungen und Hilfsdateien
+/konfusionsmatrix*.csv
+/vergleich_binaer.csv
+/--config
+/impervious:
+/low_vegetation:
+/logs/
+/runs/
+*.bak

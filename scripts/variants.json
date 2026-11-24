@@ -1,0 +1,194 @@
+[
+  {
+    "task": 0,
+    "modality": "rgb",
+    "variant_id": 0,
+    "impervious_weight": 0.4,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 1,
+    "modality": "rgb_nir",
+    "variant_id": 0,
+    "impervious_weight": 0.4,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 2,
+    "modality": "rgb",
+    "variant_id": 1,
+    "impervious_weight": 0.4,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 3,
+    "modality": "rgb_nir",
+    "variant_id": 1,
+    "impervious_weight": 0.4,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 4,
+    "modality": "rgb",
+    "variant_id": 2,
+    "impervious_weight": 0.4,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 5,
+    "modality": "rgb_nir",
+    "variant_id": 2,
+    "impervious_weight": 0.4,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 6,
+    "modality": "rgb",
+    "variant_id": 3,
+    "impervious_weight": 0.4,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 7,
+    "modality": "rgb_nir",
+    "variant_id": 3,
+    "impervious_weight": 0.4,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 8,
+    "modality": "rgb",
+    "variant_id": 4,
+    "impervious_weight": 0.6,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 9,
+    "modality": "rgb_nir",
+    "variant_id": 4,
+    "impervious_weight": 0.6,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 10,
+    "modality": "rgb",
+    "variant_id": 5,
+    "impervious_weight": 0.6,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 11,
+    "modality": "rgb_nir",
+    "variant_id": 5,
+    "impervious_weight": 0.6,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 12,
+    "modality": "rgb",
+    "variant_id": 6,
+    "impervious_weight": 0.6,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 13,
+    "modality": "rgb_nir",
+    "variant_id": 6,
+    "impervious_weight": 0.6,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 14,
+    "modality": "rgb",
+    "variant_id": 7,
+    "impervious_weight": 0.6,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 15,
+    "modality": "rgb_nir",
+    "variant_id": 7,
+    "impervious_weight": 0.6,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 16,
+    "modality": "rgb",
+    "variant_id": 8,
+    "impervious_weight": 0.8,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 17,
+    "modality": "rgb_nir",
+    "variant_id": 8,
+    "impervious_weight": 0.8,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 18,
+    "modality": "rgb",
+    "variant_id": 9,
+    "impervious_weight": 0.8,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 19,
+    "modality": "rgb_nir",
+    "variant_id": 9,
+    "impervious_weight": 0.8,
+    "max_lr": 0.001,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 20,
+    "modality": "rgb",
+    "variant_id": 10,
+    "impervious_weight": 0.8,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 21,
+    "modality": "rgb_nir",
+    "variant_id": 10,
+    "impervious_weight": 0.8,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.4
+  },
+  {
+    "task": 22,
+    "modality": "rgb",
+    "variant_id": 11,
+    "impervious_weight": 0.8,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.8
+  },
+  {
+    "task": 23,
+    "modality": "rgb_nir",
+    "variant_id": 11,
+    "impervious_weight": 0.8,
+    "max_lr": 0.0005,
+    "unsealed_weight": 0.8
+  }
+]

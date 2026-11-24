@@ -1,0 +1,9 @@
+Lokale Validierung 2026-11-12
+
+BESTANDEN: Python-Syntax beider Skripte; bash -n fuer Jobskript.
+BESTANDEN: perfekte Konfusionsmatrix, leere Klassen, binare Zuordnung, gemeinsame Fuenfklassen-Referenz mit Klasse-6-Vorhersagen als Fehler, Kies N/A fuer Fuenfklassenmodelle.
+BESTANDEN: Featuretransformationen aller 53 Konfigurationen, unveraenderte Rohwerte alter Modelle, feste LAS-Skalierung normalisierter Modelle, NIR / 5913 und kein Veraendern der Quellarrays.
+BESTANDEN: synthetische Input-Pipeline mit den echten Arraydimensionen, 20 Tile-Zuordnungen, LiDAR/RGB-Punktidentitaet, Maskenpruefung und Zurueckweisen einer geaenderten Maskenbindung. Alle sechs Klassen bei synthetischer Hoehe 5 m enthalten.
+BESTANDEN: 53 Checkpoint-Hashes aus erfolgreichem CPU-Bericht 1168435 uebernommen; Architekturquellhash stimmt mit lokal archiviertem Code ueberein.
+
+NICHT LOKAL AUSGEFUEHRT: echte GPU-Inferenz und Zugriff auf Cluster-Features/Checkpoints; diese Daten und die Cluster-CUDA-Umgebung liegen hier nicht vor. Der GPU-Job ist die abschliessende Integrationspruefung.
