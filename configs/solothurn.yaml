@@ -1,0 +1,5 @@
+aoi: {xmin: 2553000, xmax: 2570000, ymin: 1185000, ymax: 1191000}
+lidar:
+  directory: /cfs/earth/scratch/troxlflo/BA/data/raw/solothurn/SwissSURFACE3D
+tiling: {tile_size_m: 25, points_per_tile: 16384, seed: 42}
+ground_height: {k_neighbors: 8, buffer_m: 25}

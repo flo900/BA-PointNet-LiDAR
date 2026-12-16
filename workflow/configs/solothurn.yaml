@@ -1,0 +1,17 @@
+name: solothurn
+aoi: {xmin: 2553000, xmax: 2570000, ymin: 1185000, ymax: 1191000}
+lidar:
+  directory: /cfs/earth/scratch/troxlflo/BA/data/raw/solothurn/SwissSURFACE3D
+tiling: {tile_size_m: 25, points_per_tile: 16384, seed: 42}
+ground_height: {k_neighbors: 8, buffer_m: 25}
+images:
+  rgb: /cfs/earth/scratch/troxlflo/BA/data/raw/solothurn/SwissimageRGB
+  year: 2023
+  nir: /cfs/earth/scratch/troxlflo/BA/data/intermediate/solothurn/swissimagers_fluglinien_v1_1439253/SwissimageRS_fluglinien_v1.vrt
+  exclude_south_edge: true
+pilot:
+  tile: '2561-1187'
+  chunks: [42, 43]
+output_root: /cfs/earth/scratch/troxlflo/BA/data/processed
+allowed_missing: ['2553-1189', '2553-1190', '2554-1190']
+qa_report: /cfs/earth/scratch/troxlflo/BA/data/qa/qa_lidar_1439340/bericht.json
